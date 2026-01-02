@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEEB SUN Survey Solutions | Professional Land Surveying</title>
+    <meta name="description"
+        content="Professional land surveying services including DGPS, Total Station, and Boundary Marking. Govt. approved surveyors using advanced technology.">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Config for Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6', // Standard Blue
+                            600: '#2563eb', // Darker Blue
+                            700: '#1d4ed8', // Deep Blue
+                            900: '#1e3a8a', // Navy Blue
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-white">
+
+    <!-- Navigation -->
+    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-3">
+                        <img src="logo.jpg" alt="DEEB SUN Logo" class="h-14 w-auto object-contain">
+                        <div class="flex flex-col">
+                            <span class="font-bold text-xl tracking-tight text-gray-900 leading-none">DEEB SUN</span>
+                            <span class="text-xs font-medium text-brand-600 tracking-wider">SURVEY SOLUTIONS</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-brand-700 font-medium transition">Services</a>
+                    <a href="#why-us" class="text-gray-600 hover:text-brand-700 font-medium transition">Why Us</a>
+                    <a href="#contact"
+                        class="bg-brand-700 hover:bg-brand-800 text-white px-5 py-2.5 rounded-lg font-semibold transition shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                        Get a Quote
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-600 hover:text-brand-700 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-brand-50">
+        <div class="absolute inset-0 z-0 opacity-10 pattern-grid-lg text-brand-500"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+
+                <h2 class="text-3xl md:text-4xl text-brand-900 font-bold mb-10 max-w-4xl mx-auto leading-relaxed">
+                    Ensure precision and peace of mind with our government-approved land surveying solutions. Accurate
+                    boundaries, verified sketches, and advanced technology.
+                </h2>
+                <h5 class="text-xl md:text-2xl font-semibold text-gray-700 mb-6 leading-tight">
+                    Before Buying or Selling Land, <span class="text-brand-700">Use Our Services</span>
+                </h5>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact"
+                        class="inline-flex items-center justify-center gap-2 bg-brand-700 hover:bg-brand-800 text-white px-8 py-4 rounded-xl text-lg font-bold transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        <i class="fa-solid fa-file-signature"></i>
+                        Request a Survey
+                    </a>
+                    <a href="https://wa.me/916383853335" target="_blank"
+                        class="inline-flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white border-2 border-transparent px-8 py-4 rounded-xl text-lg font-bold transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Whatsapp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <div class="bg-brand-900 text-white py-12 relative z-20 -mt-8 mx-4 rounded-2xl shadow-2xl max-w-6xl lg:mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center px-4">
+            <div class="p-4 border-b md:border-b-0 md:border-r border-brand-700">
+                <div class="text-4xl text-brand-100 mb-2"><i class="fa-solid fa-certificate"></i></div>
+                <h3 class="text-xl font-bold mb-1">Govt. Approved</h3>
+                <p class="text-brand-200 text-sm">Certified & Licensed Surveyors</p>
+            </div>
+            <div class="p-4 border-b md:border-b-0 md:border-r border-brand-700">
+                <div class="text-4xl text-brand-100 mb-2"><i class="fa-solid fa-satellite-dish"></i></div>
+                <h3 class="text-xl font-bold mb-1">Advanced Tech</h3>
+                <p class="text-brand-200 text-sm">DGPS & Total Station Equipment</p>
+            </div>
+            <div class="p-4">
+                <div class="text-4xl text-brand-100 mb-2"><i class="fa-solid fa-bullseye"></i></div>
+                <h3 class="text-xl font-bold mb-1">Precise Results</h3>
+                <p class="text-brand-200 text-sm">100% Accuracy Guaranteed</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">Our Expertise</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Professional Surveying Services</h2>
+                <div class="w-20 h-1.5 bg-brand-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- DGPS -->
+                <div
+                    class="group p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-brand-200 transition-all duration-300 hover:shadow-xl shadow-sm">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-brand-700 transition-colors">DGPS
+                        Survey</h3>
+                    <p class="text-gray-600 leading-relaxed">High-precision Differential Global Positioning System
+                        surveys for large scale land mapping with centimeter-level accuracy.</p>
+                </div>
+
+                <!-- Total Station -->
+                <div
+                    class="group p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-brand-200 transition-all duration-300 hover:shadow-xl shadow-sm">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-crosshairs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-brand-700 transition-colors">Total
+                        Station Survey</h3>
+                    <p class="text-gray-600 leading-relaxed">Electronic/Optical instrument surveys for detailed
+                        topographic mapping and building construction layout.</p>
+                </div>
+
+                <!-- FMB Sketch -->
+                <div
+                    class="group p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-brand-200 transition-all duration-300 hover:shadow-xl shadow-sm">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-scroll"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-brand-700 transition-colors">FMB
+                        Sketch</h3>
+                    <p class="text-gray-600 leading-relaxed">Field Measurement Book sketch creation and verification to
+                        ensure your land records match actual ground reality.</p>
+                </div>
+
+                <!-- Boundary Marking -->
+                <div
+                    class="group p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-brand-200 transition-all duration-300 hover:shadow-xl shadow-sm">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-border-all"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-brand-700 transition-colors">
+                        Boundary Marking</h3>
+                    <p class="text-gray-600 leading-relaxed">Precise demarcation of property lines to resolve disputes
+                        and secure your land investment.</p>
+                </div>
+
+                <!-- Layout Promotion -->
+                <div
+                    class="group p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-brand-200 transition-all duration-300 hover:shadow-xl shadow-sm">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-city"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-brand-700 transition-colors">Layout
+                        Promotion</h3>
+                    <p class="text-gray-600 leading-relaxed">Planning and surveying for residential and commercial
+                        layouts in compliance with DTCP/local body regulations.</p>
+                </div>
+
+                <!-- Topo Survey -->
+                <div
+                    class="group p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-brand-200 transition-all duration-300 hover:shadow-xl shadow-sm">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-brand-700 transition-colors">
+                        Topographic Survey</h3>
+                    <p class="text-gray-600 leading-relaxed">Detailed mapping of natural and man-made features,
+                        elevation, and contours for engineering projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us / Feature Strip -->
+    <section id="why-us" class="py-20 bg-brand-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-12 opacity-5 text-9xl">
+            <i class="fa-solid fa-compass-drafting"></i>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Why Choose DEEB SUN?</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-brand-400 mt-1"></i>
+                        <span>Over 5+ years of experience in land surveying.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-brand-400 mt-1"></i>
+                        <span>Fast turnover time without compromising accuracy.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-brand-400 mt-1"></i>
+                        <span>Detailed digital reports (AutoCAD, PDF compatible).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-brand-400 mt-1"></i>
+                        <span>Transparent pricing with no hidden charges.</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                <div class="text-center">
+                    <p class="text-lg font-medium mb-4">"Precision is not just our promise, it's our practice."</p>
+                    <div class="flex items-center justify-center gap-1 text-yellow-400 text-xl mb-2">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Contact Info -->
+                <div>
+                    <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">Get In Touch</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-6">Ready to Survey Your Land?</h2>
+                    <p class="text-gray-600 text-lg mb-10">
+                        Fill out the form to request a quote or schedule a consultation. We reply within 24 hours.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-600 text-xl shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Phone</h3>
+                                <p class="text-gray-600">+91 98765 43210</p>
+                                <p class="text-gray-500 text-sm">Mon-Sat 9am to 6pm</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-600 text-xl shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Email</h3>
+                                <p class="text-gray-600">contact deebsunsurveysolutions@gamil.com</p>
+                                <p class="text-gray-500 text-sm">Online support</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-600 text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Office</h3>
+                                <p class="text-gray-600">MGR SILAI OPPOSITE,ANDIMADAM BUS STOP<br>ARIYALUR(dt),
+                                    TAMILNADU - 621 803
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 lg:p-10 border border-gray-100">
+                    <form id="quoteForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label for="name" class="text-sm font-semibold text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition bg-gray-50 focus:bg-white"
+                                    placeholder="John Doe">
+                            </div>
+                            <div class="space-y-2">
+                                <label for="phone" class="text-sm font-semibold text-gray-700">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition bg-gray-50 focus:bg-white"
+                                    placeholder="+91 9876543210">
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <label for="email" class="text-sm font-semibold text-gray-700">Email Address</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition bg-gray-50 focus:bg-white"
+                                placeholder="john@example.com">
+                        </div>
+
+                        <div class="space-y-2">
+                            <label for="service" class="text-sm font-semibold text-gray-700">Service Required</label>
+                            <select id="service" name="service" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition bg-gray-50 focus:bg-white appearance-none">
+                                <option value="" disabled selected>Select a service...</option>
+                                <option value="DGPS Survey">DGPS Survey</option>
+                                <option value="Total Station">Total Station Survey</option>
+                                <option value="FMB Sketch">FMB Sketch</option>
+                                <option value="Boundary Marking">Boundary Marking</option>
+                                <option value="Layout Promotion">Layout Promotion</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="space-y-2">
+                            <label for="message" class="text-sm font-semibold text-gray-700">Message / Details</label>
+                            <textarea id="message" name="message" rows="4"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition bg-gray-50 focus:bg-white"
+                                placeholder="Please describe your land location and requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" id="submitBtn"
+                            class="w-full bg-brand-700 hover:bg-brand-800 text-white font-bold py-4 rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <span>Submit Request</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center gap-6">
+                <div class="text-center">
+                    <h4 class="text-white text-xl font-bold mb-2">DEEB SUN SURVEY SOLUTIONS</h4>
+                    <p class="text-sm text-gray-400 mb-4">Precision Land Surveying Services.</p>
+                    <div class="text-gray-400 text-sm space-y-1">
+                        <p>MGR SILAI OPPOSITE, ANDIMADAM BUS STOP,</p>
+                        <p>ARIYALUR (dt), TAMILNADU - 621 803</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook text-xl"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-whatsapp text-xl"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram text-xl"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
